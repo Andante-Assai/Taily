@@ -1,0 +1,9 @@
+/build/
+/dist/
+.vs/
+*.user
+*.log
+*.pdb
+*.tmp
+Thumbs.db
+.DS_Store
