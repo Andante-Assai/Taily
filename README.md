@@ -48,10 +48,6 @@
 | 运动模糊 | 对移动中的尾部做时间采样。静止时没有辉光或描边。 |
 | GPU 加速 | 用 Direct3D 11 和 DirectComposition 合成。不可用时回退到软件绘制。 |
 
-## 建议设置为开机自启
-
-按 `Win + R`，输入 `shell:startup`，把指向 `Taily.exe` 的快捷方式放到打开的文件夹中，即可开机自动启动
-
 ## 从源码构建
 
 在 Windows x64 上使用系统自带的 **Windows PowerShell 5.1** 和 .NET Framework 4.8。进入仓库根目录运行以下命令。
