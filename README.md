@@ -2,7 +2,7 @@
   <img src="assets/taily-title.gif" width="680" alt="Taily · 像素字标与纯黑方块">
 </p>
 
-<p align="center">为 Windows 制作的全局跨窗口，只要存在输入框就可以看见的拖尾巴੭ﾞ。</p>
+<p align="center">全局跨窗口，只要存在输入框就可以看见的拖尾巴੭ﾞ。</p>
 
 <p align="center">
   <a href="https://github.com/Andante-Assai/Taily/releases/latest/download/Taily.exe"><img src="https://img.shields.io/badge/Download-Windows%20x64-0969da?style=flat-square" alt="下载 Windows x64 版"></a>
