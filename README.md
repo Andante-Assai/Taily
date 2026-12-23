@@ -2,7 +2,6 @@
   <img src="assets/taily-title.gif" width="720" alt="Taily · 像素字标与纯黑方块">
 </h1>
 
-Windows 文字光标拖尾。打字、按方向键或切换输入框时，光标直接落在新的插入点，尾巴跟着收拢。
 
 [下载 Windows x64 版](https://github.com/Andante-Assai/Taily/releases/latest/download/Taily.exe) · [发布记录](https://github.com/Andante-Assai/Taily/releases) · [从源码构建](#从源码构建)
 
