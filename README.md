@@ -1,4 +1,6 @@
-# Taily
+<h1 align="center">
+  <img src="assets/taily-title.gif" width="720" alt="Taily · 像素字标与纯黑方块">
+</h1>
 
 Windows 文字光标拖尾。打字、按方向键或切换输入框时，光标直接落在新的插入点，尾巴跟着收拢。
 
