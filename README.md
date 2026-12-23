@@ -18,7 +18,7 @@
   <br>
   <img src="assets/preview.gif" width="760" alt="Taily 的文字光标在浅色和深色编辑区之间移动，拖尾逐渐收拢">
   <br>
-  <sub>预览使用 Taily 的软件渲染路径和预设的光标位置生成。</sub>
+  <sub>预览</sub>
 </p>
 
 ## 开始使用
@@ -29,7 +29,7 @@
 
 支持 Windows x64 和 .NET Framework 4.8，主要在 Windows 11 上测试。单文件便携版无需管理员权限。发布的 EXE 未做代码签名。
 
-### 为什么微信推荐常亮
+### 关于微信常亮
 
 部分微信版本自己绘制绿色光标，Windows 在打字时可能拿不到标准插入点坐标。原生竖线闪灭时，定位也会中断。Taily 可以在当前用户的 Windows 设置里关闭文字光标闪烁，让遵循该设置的编辑器持续显示插入点。
 
@@ -48,17 +48,9 @@
 | 运动模糊 | 对移动中的尾部做时间采样。静止时没有辉光或描边。 |
 | GPU 加速 | 用 Direct3D 11 和 DirectComposition 合成。不可用时回退到软件绘制。 |
 
-## 自启与移除
+## 建议设置为开机自启
 
-按 `Win + R`，输入 `shell:startup`，把指向 `Taily.exe` 的快捷方式放到打开的文件夹中，即可登录时启动。删除快捷方式可取消自启。
-
-要彻底移除，先按需还原系统光标设置，从托盘退出，再删除 EXE、快捷方式和 `%LOCALAPPDATA%\Taily` 中的配置。也可以运行 `Taily.exe --exit` 退出当前实例。
-
-## 定位和隐私
-
-Taily 使用 Win32、MSAA 和 UI Automation 查询前台插入点，必要时在内存中采样局部屏幕像素，用于背景配色、边缘对齐和微信定位。程序不保存屏幕截图、输入内容或按键记录，不联网。关闭微信备用定位后，自动配色和其他应用的边缘校准仍可能使用局部像素。
-
-自绘控件、多光标编辑器、受保护窗口以及部分输入法可能无法可靠提供插入点。不同显示缩放下，原生竖线和覆盖层也可能有细小偏差。
+按 `Win + R`，输入 `shell:startup`，把指向 `Taily.exe` 的快捷方式放到打开的文件夹中，即可开机自动启动
 
 ## 从源码构建
 
@@ -74,9 +66,3 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1 -Test
 - `src/Rendering` 负责四角运动、抗锯齿、GPU 合成及软件回退。
 - `src/Program.cs` 管理单实例、托盘菜单和帧调度。
 - `tests/Regression.cs` 验证动画收尾、输入框切换、微信定位以及浏览器行首回跳保护。
-
-## 许可与致谢
-
-采用 [GNU GPL v3](LICENSE)。四角运动和拖尾收尾参考 Kovid Goyal 与 kitty 贡献者的 [cursor_trail.c](https://github.com/kovidgoyal/kitty/blob/2620b45b23e1da3f09fec845ff3f1bdb7b29ba34/kitty/cursor_trail.c) 和 [运动模糊着色器](https://github.com/kovidgoyal/kitty/blob/2620b45b23e1da3f09fec845ff3f1bdb7b29ba34/kitty/shaders/custom/cursor-trail-motion-blur.slang)，在 Windows 上用 C# 实现。
-
-原着色器版权归 Kovid Goyal 所有，Copyright (C) 2026 Kovid Goyal。
