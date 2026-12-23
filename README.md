@@ -1,13 +1,25 @@
-<h1 align="center">
-  <img src="assets/taily-title.gif" width="720" alt="Taily · 像素字标与纯黑方块">
-</h1>
+<p align="center">
+  <img src="assets/taily-title.gif" width="680" alt="Taily · 像素字标与纯黑方块">
+</p>
 
+<p align="center">为 Windows 文字光标加上跟随打字、方向键和窗口切换的拖尾。</p>
 
-[下载 Windows x64 版](https://github.com/Andante-Assai/Taily/releases/latest/download/Taily.exe) · [发布记录](https://github.com/Andante-Assai/Taily/releases) · [从源码构建](#从源码构建)
+<p align="center">
+  <a href="https://github.com/Andante-Assai/Taily/releases/latest/download/Taily.exe"><img src="https://img.shields.io/badge/Download-Windows%20x64-0969da?style=flat-square" alt="下载 Windows x64 版"></a>
+  <a href="https://github.com/Andante-Assai/Taily/releases"><img src="https://img.shields.io/github/v/release/Andante-Assai/Taily?style=flat-square&amp;label=Release&amp;color=0969da" alt="最新发布版本"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL%20v3-555?style=flat-square" alt="GNU GPL v3 许可证"></a>
+</p>
 
-![Taily 的文字光标在浅色和深色编辑区之间移动，拖尾逐渐收拢](assets/preview.gif)
+<p align="center">
+  <a href="#开始使用">开始使用</a> · <a href="#调整效果">调整效果</a> · <a href="#从源码构建">从源码构建</a>
+</p>
 
-<sub>预览使用 Taily 的软件渲染路径和预设的光标位置生成。</sub>
+<p align="center">
+  <br>
+  <img src="assets/preview.gif" width="760" alt="Taily 的文字光标在浅色和深色编辑区之间移动，拖尾逐渐收拢">
+  <br>
+  <sub>预览使用 Taily 的软件渲染路径和预设的光标位置生成。</sub>
+</p>
 
 ## 开始使用
 
